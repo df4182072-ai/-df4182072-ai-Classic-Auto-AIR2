@@ -1,0 +1,5 @@
+{
+  "name": "Classic Auto Air Dashboard",
+  "description": "Internal business dashboard for Classic Auto Air, managing AC repair bookings, technician assignments, and invoicing.",
+  "requestFramePermissions": []
+}
